@@ -1,6 +1,6 @@
-# 36 Mornings
+# 36 Days
 
-A phone app for twelve weeks of gentle strength training at home, three mornings a week.
+A phone app for twelve weeks of gentle strength training at home, three days a week.
 
 Open it: https://greggic.github.io/36-mornings/
 
